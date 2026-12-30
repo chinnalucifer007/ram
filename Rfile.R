@@ -8,4 +8,10 @@ hello
 
 ok
 step 1:- change the windows (Control Panel\User Accounts\Credential Manager)
-step 2:-
+step 2:-create username. password and network name
+step 3:-connect with git in Rstudio
+step 4:-write your code and commit it side git.
+step 5:-push your code to the remote repository.
+
+
+later
